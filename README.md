@@ -25,6 +25,14 @@ This is a geometric demonstration. It ignores vertical lifting, joint limits, ma
 
 Next, add a keep-out zone and compare the distance travelled by the gripper with the total angle turned by the joints.
 
+## The gripper can hide an error
+
+Set the links to 3 m and 4 m and the target to (3, 4). With the two bend directions the elbow joint sits at (3, 0) or approximately (−0.84, 2.88). Both give the same gripper position. A check on the final position alone cannot identify which arm configuration was used.
+
+In the [Embodied Intelligence Lab](https://huggingface.co/spaces/walidsharif-dev/embodied-intelligence-lab), compare the raw wrist error with the corrected movement. That experiment uses a different arm and scale, so compare the type of error before comparing distances.
+
+[Innovation Laboratory](https://walidsharif.com/lab/)
+
 ## Run and verify
 
 Use Node.js 24. The build needs no package downloads, hosted model or API key.
