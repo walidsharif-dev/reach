@@ -53,3 +53,16 @@ test('Transfer from quay A to B stays within reach and ends in the bay', () => {
   near(end.x, bay.x)
   near(end.y, bay.y)
 })
+
+test('Transit takes the short arc across the ±π bearing boundary and clamps playback', () => {
+  const from = {x: -4, y: 1}
+  const to = {x: -4, y: -1}
+  const mid = transit(from, to, 0.5)
+  near(mid.x, -Math.sqrt(17))
+  near(mid.y, 0)
+  for (const [time, expected] of [[-1, from], [2, to]]) {
+    const point = transit(from, to, time)
+    near(point.x, expected.x)
+    near(point.y, expected.y)
+  }
+})

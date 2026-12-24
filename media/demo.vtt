@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Can a two-link crane move this container between bays?
+
+00:00:04.000 --> 00:00:08.000
+Pick up the blue container at bay A.
+
+00:00:08.000 --> 00:00:12.000
+Move to bay B. The gripper follows a curve inside the ring.
+
+00:00:12.000 --> 00:00:16.000
+Place the cargo when the gripper reaches the marked bay.
+
+00:00:16.000 --> 00:00:20.000
+Start again. The two links measure three and four metres.
+
+00:00:20.000 --> 00:00:24.000
+Set the target to (3, 4). The elbow bends through 90°.
+
+00:00:24.000 --> 00:00:28.000
+Switch elbow direction. Two poses reach the same point.
+
+00:00:28.000 --> 00:00:32.000
+Move the target beyond seven metres. The arm stops short.
+
+00:00:32.000 --> 00:00:36.000
+Explore the geometry by changing either link length.
+
