@@ -50,8 +50,8 @@ node build.mjs
 
 Try a complete transfer with the keyboard. Record the focus order, target instructions and every point where a pointer feels necessary.
 
-[Roadmap](ROADMAP.md) · [Issues](https://github.com/walidsharif-dev/reach/issues) · [Security](SECURITY.md) · [Changes](CHANGELOG.md)
+[Roadmap](ROADMAP.md) · [Issues](https://github.com/walidsharif-dev/reach/issues) · [Security](SECURITY.md) · [Changes](CHANGELOG.md) · [Editorial Policy](https://walidsharif.com/editorial-policy/)
 
 ## Credits
 
-This fictional experiment is part of [Night Shift](https://walidsharif-dev.github.io/night-shift/), a portfolio by [Walid Sharif](https://walidsharif.com/) in Perth, Western Australia. The project uses simulated data and was developed with assistance from OpenAI Codex. The GitHub mark identifies the profile link and belongs to GitHub. The recording shows the local application with simulated inputs. The code and artwork have no general reuse licence.
+This fictional experiment is part of [Night Shift](https://walidsharif-dev.github.io/night-shift/), a portfolio by [Walid Sharif](https://walidsharif.com/) in Perth, Western Australia. The project uses simulated data. The GitHub mark identifies the profile link and belongs to GitHub. The recording shows the local application with simulated inputs. The code and artwork have no general reuse licence.
